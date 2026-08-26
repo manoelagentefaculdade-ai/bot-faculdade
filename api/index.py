@@ -14,7 +14,7 @@ TELEGRAM_API_URL = f"https://api.telegram.org/bot{TELEGRAM_TOKEN}"
 
 # Configurando o Gemini (Modelo Flash: rápido e ótimo para imagens)
 genai.configure(api_key=GEMINI_API_KEY)
-model = genai.GenerativeModel('gemini-1.5-flash')
+model = genai.GenerativeModel('gemini-1.5-pro')
 
 def enviar_mensagem_telegram(chat_id, texto):
     """Envia uma mensagem de texto de volta para o usuário no Telegram."""
