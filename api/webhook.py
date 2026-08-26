@@ -8,8 +8,8 @@ from PIL import Image
 app = Flask(__name__)
 
 # Pegando as chaves configuradas na Vercel
-TELEGRAM_TOKEN = os.environ.get('8516903663:AAFN5dHDuwzA_s3BSgOKW6Fiu-ptmY5IWkM')
-GEMINI_API_KEY = os.environ.get('AQ.Ab8RN6LMxuTZLkYqHeEn8GIqfE9FttSfLiftwtrC6Sk3CIwCcA')
+TELEGRAM_TOKEN = os.environ.get('TELEGRAM_BOT_TOKEN')
+GEMINI_API_KEY = os.environ.get('GEMINI_API_KEY')
 TELEGRAM_API_URL = f"https://api.telegram.org/bot{TELEGRAM_TOKEN}"
 
 # Configurando o Gemini (Modelo Flash: rápido e ótimo para imagens)
