@@ -39,7 +39,7 @@ def baixar_imagem_telegram(file_id):
     return imagem
 
 # A Vercel vai rotear os acessos para esta função
-@app.route('/api/webhook', methods=['POST', 'GET'])
+@app.route('/api', methods=['POST', 'GET'])
 def webhook():
     if request.method == 'GET':
         return "O bot está online e respirando!", 200
